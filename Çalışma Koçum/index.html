@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Çalışma Koçum</title>
+<meta name="claude:search" content="Çoklu ders yapısına hazır; şu an Introduction to Computer Programming (Java) dersi için Duolingo tarzı kişisel çalışma koçu uygulaması. Kıvrımlı level haritası, 3-4 dakikalık alt dersler, gerçek kod yazma alanı ve mini projeler, XP ve seri sayacı, adım adım kod izleme, çıktı tahmini, kod bloklarını sıralama, hata telafi turu, zayıf nokta kurtarma testi tamamlanan seviyeler için 60 saniyelik ⚡ Hız Testi ile rekor kaydı ve ve soruların yanında tepki veren koç karakterleri ile üç yetişkin mentor koç arasından seçim yapılır. Aurora arka planlı, camsı kartlar ve parlak 3D düğmelerle modern, animasyonlu, mobil uyumlu arayüz; her alt dersin testi yalnızca o derste öğretilenleri sorar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body><div id="app"></div><canvas id="cf" style="position:fixed;inset:0;pointer-events:none;z-index:30"></canvas>
+
+<!-- ===== 1) DERS KAYDI: ders listesi (COURSE_REG) ve DERS_VERI kabuğu. Her zaman ilk sırada. ===== -->
+<script src="dersler/dersler-kayit.js"></script>
+
+<!-- ===== 2) DERS İÇERİKLERİ: Introduction to Computer Programming (intro-prog), seviye sırasıyla ===== -->
+<script src="dersler/intro-prog/seviye-1.js"></script>
+<script src="dersler/intro-prog/seviye-2.js"></script>
+<script src="dersler/intro-prog/seviye-3.js"></script>
+<script src="dersler/intro-prog/seviye-4.js"></script>
+<script src="dersler/intro-prog/seviye-5.js"></script>
+<script src="dersler/intro-prog/seviye-6.js"></script>
+<script src="dersler/intro-prog/seviye-7.js"></script>
+<!-- Yeni ders eklenirse: kendi script satırları BU SATIRIN ÜSTÜNE, app.js'in üstüne eklenir (bkz. mimari-harita.txt, Bölüm 4). -->
+
+<!-- DERS: Introduction to Computer Engineering and Career Planning (intro-ce), seviye sırasıyla -->
+<script src="dersler/intro-ce/seviye-1.js"></script>
+<script src="dersler/intro-ce/seviye-2.js"></script>
+<script src="dersler/intro-ce/seviye-3.js"></script>
+<script src="dersler/intro-ce/seviye-4.js"></script>
+<script src="dersler/intro-ce/seviye-5.js"></script>
+<script src="dersler/intro-ce/seviye-6.js"></script>
+<script src="dersler/intro-ce/seviye-7.js"></script>
+<script src="dersler/intro-ce/seviye-8.js"></script>
+<script src="dersler/intro-ce/seviye-9.js"></script>
+<script src="dersler/intro-ce/seviye-10.js"></script>
+<script src="dersler/intro-ce/seviye-11.js"></script>
+
+<!-- ===== 3) UYGULAMA MOTORU: her zaman en son ===== -->
+<script src="app.js"></script>
+</body></html>
